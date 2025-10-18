@@ -2,6 +2,7 @@
 
 import dokumen
 
+
 class Kontak:
     def __init__(self):
         self.kontak = dokumen.membuka_kontak()
